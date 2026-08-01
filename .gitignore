@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# VS Code (opzionale: rimuovi questa riga se vuoi versionare le impostazioni)
+# .vscode/
+
+# Log (opzionale: se non vuoi versionare i log di esecuzione)
+# Logs/
