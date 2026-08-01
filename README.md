@@ -13,7 +13,7 @@ In base al sistema operativo in uso (***è consigliato scaricare la versione 8**
 
 Posizionarsi all'interno della root principale:
 
-// da modificare e mettere la mia `cd progetto_icon_guerra_lassandro`
+`cd progetto_icon_AriannaAulenta.`
 
 Installare le dipendenze:
 
